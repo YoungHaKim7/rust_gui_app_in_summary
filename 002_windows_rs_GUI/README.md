@@ -1,3 +1,8 @@
+# 여기에 정리중.
+- https://github.com/YoungHaKim7/window-rs_GUI_training
+
+<hr />
+
 # link
 
 - [Windows공식문서 API공부하기](#windows-api문서)
@@ -5,8 +10,6 @@
 
 <hr>
 
-# 여기에 정리중.
-- https://github.com/YoungHaKim7/window-rs_GUI_training
 
 <hr />
 
