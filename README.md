@@ -5,6 +5,9 @@
 - immediate mode는 공부할때 쓰는 공부용(최적화가 전혀 되지 않는다.)
   - [(외부링크) What does "immediate mode" mean in OpenGL?](https://stackoverflow.com/questions/6733934/what-does-immediate-mode-mean-in-opengl)
 
+- Immediate 모드 VS Retained 모드 잘 설명됨.
+  - [Discord's Rust Rewrite Uses This Next-Level Framework | Code to the Moon](https://youtu.be/tNiHfcaqPcY?si=zlYeGht_eJZ19l99)
+
 <hr />
 
 # OpenGL배우기 좋은 곳
