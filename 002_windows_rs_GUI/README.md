@@ -1,6 +1,9 @@
 # 여기에 정리중.
 - https://github.com/YoungHaKim7/window-rs_GUI_training
 
+### 여기에 다시 정리(261203)
+- https://github.com/YoungHaKim7/windows-rs_tutorial
+
 <hr />
 
 # link
