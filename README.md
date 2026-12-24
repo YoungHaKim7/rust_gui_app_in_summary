@@ -10,7 +10,7 @@
 
 <hr />
 
-# 현재 선택할수 있는 최고의 GUI
+# 현재 선택할수 있는 최고의 GUI(작성일 기준(261224))
 
 <table border="1">
     <tr>
@@ -24,14 +24,14 @@
     <tr align="center">
         <td><a href="https://github.com/YoungHaKim7/windows-rs_tutorial" />windows-rs를 이용한 win32API를 이용해<br /> 커널을 직접 땡겨쓰자<br />바이너리 용량이 작다.</a></td>
         <td><a href="https://github.com/YoungHaKim7/metal-cpp-rs" />Metal(metal-cpp-rs) 을 활용한 macOS커널을 직접 땡겨서 쓰자. <br />바이너리 용량이 작다. </a></td>
-        <td><a href="https://github.com/zed-industries/gpui" />zed에디터를 만든곳 GPUI 현재(261224) 최고임.<br />바이너리 용량이 작다. </a></td>
+        <td><a href="https://github.com/zed-industries/gpui" />zed에디터를 만든곳 GPUI 현재(261224) 최고임.<br />바이너리 용량이 작다.</td>
     </tr>
     <tr>
       <td>GPUI가 윈도우OS까지 커버될날이 올듯</td>
-      <td colspan="2" align="center">Rust GPUI 가 macOS/ linuxOS커버됨(261224)</td>
+      <td colspan="2" align="center"><a href="https://github.com/zed-industries/gpui" />Rust GPUI 가 macOS/ linuxOS커버됨) </a><br /><a href="https://gpui.rs/" />https://gpui.rs/<br />GPUI공식 홈페이지</a></td>
     </tr>
     <tr>
-      <td colspan="3" align="center"><a href="https://github.com/YoungHaKim7/rust_gui_vulkan_trainning" /> Rust Vulkan활용하기(261224<br />독립된 환경에서 실행되서 바이너리 용량이 약간 크다.<br /> 장점은 커널 도움없이 혼자 된다.<br />(열악한)악조건에서도 실행가능하다.</a></td>
+      <td colspan="3" align="center"><a href="https://github.com/YoungHaKim7/rust_gui_vulkan_trainning" /> Rust Vulkan활용하기<br />독립된 환경에서 실행되서 바이너리 용량이 약간 크다.<br /> 장점은 커널 도움없이 혼자 된다.<br />(열악한)악조건에서도 실행가능하다.</a></td>
     </tr>
     <tr>
       <td colspan="3" align="center"><a href="https://github.com/linebender/xilem" /> Rust GUI의 이상적인 종착지(xilem). 아직 개발중. 현재ver. 0.5 (261224)<br />독립된 환경에서 실행되서 바이너리 용량도 작고.<br /> 장점은 커널 도움없이 혼자 된다.<br />(열악한)악조건에서도 실행가능하다.</a><br />장점만 있는 GUI 예전 druid개발자<br />구글의 지원금 받아 개발하고 있는 xilem프로젝트 이것만 기다리는중.</td>
