@@ -49,6 +49,14 @@
   
 </table>
 
+- [Immediate VS retained VS web view차이점 이해 | The State of GUI Development in Rust(261214)](https://youtu.be/-ANcD19osMQ?si=GveiCMBNB4uAJDsw)
+
+- [Rust GUI) Benchmarking GUI Frameworks-261210기준 | 원본blog](https://blog.zortax.de/posts/benchmarking-gui-frameworks)
+
+
+fork
+- https://economiceco.tistory.com/m/20217
+
 <hr />
 
 # OpenGL배우기 좋은 곳
