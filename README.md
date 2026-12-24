@@ -10,16 +10,26 @@
 
 <hr />
 
-# 현재 선택할수 있는 최고의 GUI(작성일 기준(261224))
+# 현재 선택할수 있는 최고의 러스트 GUI(작성일 기준(261224))
+
+<p align="center">
+  <img alt="windows" width=30px src="https://user-images.githubusercontent.com/67513038/210921131-627bcc59-266f-4228-b6ee-37018b5004b7.png" />
+  <img alt="apple" width=30px src="https://user-images.githubusercontent.com/67513038/210920737-91c0c09a-e8b1-4343-92d5-17db686c2373.png" />
+  <img align="space-around" alt="linux" width="26px" src="https://user-images.githubusercontent.com/67513038/210177859-6623064c-7344-46ce-a0d3-b6dcf21410e2.png">
+  <img alt="rust" width=30px src="https://github.com/user-attachments/assets/3489669b-63c0-439e-b507-9b2bfb3fdd5e" />
+  <a href="https://www.rust-lang.org/" rel="nofollow noopener noreferrer">
+    <img src="https://img.shields.io/badge/Rust-1.100+-orange.svg" alt="Rust">
+  </a>
+</p>
 
 <table border="1">
     <tr>
     <td colspan="3" align="center">Rust GUI(261224)</td>
     </tr>
     <tr align="center">
-        <td>WindowsOS</td>
-        <td>macOS</td>
-        <td>LinuxOS</td>
+        <td>WindowsOS<img alt="windows" width=30px src="https://user-images.githubusercontent.com/67513038/210921131-627bcc59-266f-4228-b6ee-37018b5004b7.png" /></td>
+        <td>macOS<img alt="apple" width=30px src="https://user-images.githubusercontent.com/67513038/210920737-91c0c09a-e8b1-4343-92d5-17db686c2373.png" /></td>
+        <td>LinuxOS<img align="space-around" alt="linux" width="26px" src="https://user-images.githubusercontent.com/67513038/210177859-6623064c-7344-46ce-a0d3-b6dcf21410e2.png"></td>
     </tr>
     <tr align="center">
         <td><a href="https://github.com/YoungHaKim7/windows-rs_tutorial" />windows-rs를 이용한 win32API를 이용해<br /> 커널을 직접 땡겨쓰자<br />바이너리 용량이 작다.</a></td>
