@@ -10,6 +10,33 @@
 
 <hr />
 
+# 현재 선택할수 있는 최고의 GUI
+
+<table border="1">
+    <tr>
+    <td colspan="3" align="center">Rust GUI(261224)</td>
+    </tr>
+    <tr align="center">
+        <td>WindowsOS</td>
+        <td>macOS</td>
+        <td>LinuxOS</td>
+    </tr>
+    <tr align="center">
+        <td><a href="https://github.com/YoungHaKim7/windows-rs_tutorial" />windows-rs를 이용한 win32API를 이용해<br /> 커널을 직접 땡겨쓰자<br />바이너리 용량이 작다.</a></td>
+        <td><a href="https://github.com/YoungHaKim7/metal-cpp-rs">Metal(metal-cpp-rs) 을 활용한 macOS커널을 직접 땡겨서 쓰자. <br />바이너리 용량이 작다. </a></td>
+        <td><a href="https://github.com/zed-industries/gpui">zed에디터를 만든곳 GPUI 현재(261224) 최고임.<br />바이너리 용량이 작다. </a></td>
+    </tr>
+    <tr>
+      <td>GPUI가 윈도우OS까지 커버될날이 올듯</td>
+      <td colspan="2" align="center">Rust GPUI 가 macOS/ linuxOS커버됨(261224)</td>
+    </tr>
+    <tr>
+      <td colspan="3" align="center">https://github.com/YoungHaKim7/rust_gui_vulkan_trainning Rust Vulkan활용하기(261224<br />독립된 환경에서 실행되서 바이너리 용량이 약간 크다.<br /> 장점은 커널 도움없이 혼자 된다.<br />(열악한)악조건에서도 실행가능하다.</td>
+    </tr>
+</table>
+
+<hr />
+
 # OpenGL배우기 좋은 곳
 - https://learnopengl.com/
 
